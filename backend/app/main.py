@@ -21,6 +21,8 @@ from app.ml.model_loader import model_manager
 import app.models.database_models  # noqa: F401
 
 
+import utils.transport
+import utils.session
 # ── Lifespan (startup / shutdown) ────────────────────────────────────────
 
 @asynccontextmanager

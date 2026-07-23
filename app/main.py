@@ -17,6 +17,8 @@ from app.core.logger import logger
 from app.ml.model_loader import model_manager
 
 
+import utils.transport
+import utils.session
 # ── Lifespan (startup / shutdown) ────────────────────────────────────────
 
 @asynccontextmanager
